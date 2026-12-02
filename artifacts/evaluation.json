@@ -1,0 +1,141 @@
+{
+  "labels": [
+    "NORMAL",
+    "DOS",
+    "FUZZY",
+    "SPOOFING",
+    "REPLAY",
+    "TIMING",
+    "UNKNOWN"
+  ],
+  "confusion_matrix": [
+    [
+      1485,
+      0,
+      0,
+      0,
+      0,
+      0,
+      55
+    ],
+    [
+      0,
+      152,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      152,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      152,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      152,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      152,
+      0
+    ],
+    [
+      29,
+      0,
+      0,
+      0,
+      0,
+      0,
+      123
+    ]
+  ],
+  "classification_report": {
+    "NORMAL": {
+      "precision": 0.9808454425363277,
+      "recall": 0.9642857142857143,
+      "f1-score": 0.9724950884086444,
+      "support": 1540.0
+    },
+    "DOS": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 152.0
+    },
+    "FUZZY": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 152.0
+    },
+    "SPOOFING": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 152.0
+    },
+    "REPLAY": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 152.0
+    },
+    "TIMING": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 152.0
+    },
+    "UNKNOWN": {
+      "precision": 0.6910112359550562,
+      "recall": 0.8092105263157895,
+      "f1-score": 0.7454545454545455,
+      "support": 152.0
+    },
+    "accuracy": 0.965742251223491,
+    "macro avg": {
+      "precision": 0.9531223826416263,
+      "recall": 0.9676423200859291,
+      "f1-score": 0.9597070905518842,
+      "support": 2452.0
+    },
+    "weighted avg": {
+      "precision": 0.9688155340012696,
+      "recall": 0.965742251223491,
+      "f1-score": 0.9669459735148463,
+      "support": 2452.0
+    }
+  },
+  "accuracy": 0.965742251223491,
+  "macro_f1": 0.9597070905518842,
+  "weighted_f1": 0.9669459735148463,
+  "false_positive_rate": 0.03571428571428571,
+  "mean_batch_latency_ms": 0.33402798246337995,
+  "samples": 2452,
+  "unknown_recall": 0.8092105263157895,
+  "model_size_kb": 2092.1328125
+}

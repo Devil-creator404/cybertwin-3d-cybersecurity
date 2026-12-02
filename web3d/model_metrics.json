@@ -1,0 +1,104 @@
+{
+  "dataset": "Deterministic synthetic digital-twin feature set",
+  "seed": 20260728,
+  "train_rows": 5400,
+  "test_rows": 1800,
+  "accuracy": 1.0,
+  "macro_f1": 1.0,
+  "classes": [
+    "BMS_FDIA",
+    "BRAKE_DOS",
+    "COORDINATED",
+    "GPS_SPOOF",
+    "LIDAR_PHANTOM",
+    "NORMAL",
+    "SPEED_SPOOF",
+    "STEERING_INJECTION"
+  ],
+  "confusion_matrix": [
+    [
+      225,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      225,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      225,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      225,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      225,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      225,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      225,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      225
+    ]
+  ],
+  "rf_trees": 36,
+  "isolation_trees": 28,
+  "isolation_threshold": 0.5708031409719534,
+  "limitations": "Synthetic laboratory model. Results are not evidence of real-vehicle safety."
+}

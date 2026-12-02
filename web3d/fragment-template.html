@@ -1,0 +1,97 @@
+<div id="cybertwin-3d-root">
+  <div class="viz-controls" aria-label="Simulation controls">
+    <label class="form-label ct-control-field" for="ct-drive-mode">
+      Driving profile
+      <select class="form-select" id="ct-drive-mode">
+        <option value="AUTONOMOUS">Autonomous</option>
+        <option value="ECO">Eco</option>
+        <option value="SPORT">Sport</option>
+        <option value="MANUAL">Manual assist</option>
+        <option value="PARK">Park</option>
+      </select>
+    </label>
+    <label class="form-label ct-control-field" for="ct-attack-select">
+      Disturbance scenario
+      <select class="form-select" id="ct-attack-select">
+        <option value="SPEED_SPOOF">Speed spoofing</option>
+        <option value="STEERING_INJECTION">Steering injection</option>
+        <option value="BRAKE_DOS">Brake ECU denial of service</option>
+        <option value="GPS_SPOOF">GPS spoofing</option>
+        <option value="LIDAR_PHANTOM">LiDAR phantom obstacle</option>
+        <option value="BMS_FDIA">BMS false-data injection</option>
+        <option value="COORDINATED">Coordinated multi-sensor attack</option>
+        <option value="SPEED_SENSOR_FAULT">Wheel-speed sensor fault</option>
+        <option value="LIDAR_DEGRADATION">LiDAR degradation fault</option>
+      </select>
+    </label>
+    <button class="btn btn-primary" id="ct-inject" type="button">Start scenario</button>
+    <button class="btn" id="ct-run" type="button">Pause</button>
+    <button class="btn btn-ghost" id="ct-reset" type="button">Reset</button>
+    <label class="form-check form-switch" for="ct-mitigation">
+      <input class="form-check-input" id="ct-mitigation" type="checkbox" checked>
+      <span class="form-check-label">Self-healing response</span>
+    </label>
+    <label class="form-check form-switch" for="ct-shield">
+      <input class="form-check-input" id="ct-shield" type="checkbox" checked>
+      <span class="form-check-label">Safety-barrier shield</span>
+    </label>
+  </div>
+
+  <div class="viz-grid" aria-label="Live safety metrics">
+    <div class="card viz-stat">
+      <span class="text-muted">Vehicle mode</span>
+      <span class="viz-stat-value" id="ct-mode-value">AUTONOMOUS</span>
+      <span class="text-small text-muted" id="ct-mode-context">Safety: NORMAL</span>
+    </div>
+    <div class="card viz-stat">
+      <span class="text-muted">Twin divergence</span>
+      <span><span class="viz-stat-value" id="ct-twin-value">0.00</span> m</span>
+      <span class="text-small text-muted" id="ct-twin-context">Observed vs trusted trajectory</span>
+    </div>
+    <div class="card viz-stat">
+      <span class="text-muted">Threat score</span>
+      <span class="viz-stat-value" id="ct-threat-value">0%</span>
+      <span class="text-small text-muted" id="ct-threat-context">No active attack</span>
+    </div>
+  </div>
+
+  <div class="card ct-stage" id="ct-stage" role="img" aria-label="Moving autonomous electric vehicle with sensor field, road, and cyberattack status">
+    <div class="ct-stage-status">
+      <span class="viz-badge" id="ct-status-badge">All channels trusted</span>
+      <span class="viz-badge" id="ct-shield-badge">Barrier margin 2.70 m</span>
+      <span class="viz-badge" id="ct-detector-badge">RF normal · IF 0.00</span>
+    </div>
+  </div>
+
+  <div class="ct-readouts text-small" aria-label="CAN and vehicle telemetry">
+    <span><span class="ct-key">Actual speed</span><strong id="ct-actual-speed">47.0 km/h</strong></span>
+    <span><span class="ct-key">CAN speed</span><strong id="ct-bus-speed">47.0 km/h</strong></span>
+    <span><span class="ct-key">Lane error</span><strong id="ct-lane-error">0.00 m</strong></span>
+    <span><span class="ct-key">Reported SoC</span><strong id="ct-soc">78.0%</strong></span>
+    <span><span class="ct-key">CAN load</span><strong id="ct-bus-load">29%</strong></span>
+    <span><span class="ct-key">Diagnosis</span><strong id="ct-diagnosis">NORMAL</strong></span>
+    <span><span class="ct-key">Safety margin</span><strong id="ct-safety-margin">2.70 m</strong></span>
+  </div>
+  <div class="ct-trust-list text-small" aria-label="Adaptive sensor trust">
+    <span><span class="ct-key">Speed</span><meter id="ct-trust-speed" min="0" max="1" value="1">100%</meter><strong id="ct-trust-speed-value">100%</strong></span>
+    <span><span class="ct-key">Steering</span><meter id="ct-trust-steer" min="0" max="1" value="1">100%</meter><strong id="ct-trust-steer-value">100%</strong></span>
+    <span><span class="ct-key">Brake</span><meter id="ct-trust-brake" min="0" max="1" value="1">100%</meter><strong id="ct-trust-brake-value">100%</strong></span>
+    <span><span class="ct-key">GPS</span><meter id="ct-trust-gps" min="0" max="1" value="1">100%</meter><strong id="ct-trust-gps-value">100%</strong></span>
+    <span><span class="ct-key">LiDAR</span><meter id="ct-trust-lidar" min="0" max="1" value="1">100%</meter><strong id="ct-trust-lidar-value">100%</strong></span>
+    <span><span class="ct-key">BMS</span><meter id="ct-trust-bms" min="0" max="1" value="1">100%</meter><strong id="ct-trust-bms-value">100%</strong></span>
+  </div>
+  <div class="ct-detail text-small" id="ct-detail" aria-live="polite">
+    Counterfactual twin aligned; all sensor channels trusted.
+  </div>
+</div>
+
+<style>
+/*__CYBERTWIN_STYLES__*/
+</style>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+/*__CYBERTWIN_MODEL__*/
+</script>
+<script>
+/*__CYBERTWIN_APP__*/
+</script>

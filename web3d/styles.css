@@ -1,0 +1,80 @@
+#cybertwin-3d-root {
+  color: var(--foreground);
+  display: grid;
+  gap: 0.75rem;
+  width: 100%;
+}
+
+#cybertwin-3d-root .ct-control-field {
+  display: grid;
+  gap: 0.3rem;
+  min-width: min(100%, 15rem);
+}
+
+#cybertwin-3d-root .ct-stage {
+  height: 460px;
+  min-height: 320px;
+  overflow: hidden;
+  position: relative;
+}
+
+#cybertwin-3d-root .ct-stage canvas {
+  display: block;
+  height: 100%;
+  width: 100%;
+}
+
+#cybertwin-3d-root .ct-stage-status {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  left: 0.75rem;
+  pointer-events: none;
+  position: absolute;
+  right: 0.75rem;
+  top: 0.75rem;
+  z-index: 1;
+}
+
+#cybertwin-3d-root .ct-stage-status > :last-child {
+  margin-inline-start: auto;
+}
+
+#cybertwin-3d-root .ct-readouts,
+#cybertwin-3d-root .ct-trust-list {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem 1.25rem;
+}
+
+#cybertwin-3d-root .ct-readouts span,
+#cybertwin-3d-root .ct-trust-list span {
+  white-space: nowrap;
+}
+
+#cybertwin-3d-root .ct-trust-list meter {
+  accent-color: var(--viz-series-2);
+  inline-size: 4.5rem;
+  margin-inline-end: 0.3rem;
+  vertical-align: middle;
+}
+
+#cybertwin-3d-root .ct-key {
+  color: var(--muted-foreground);
+  margin-inline-end: 0.25rem;
+}
+
+#cybertwin-3d-root .ct-detail {
+  min-height: 1.5rem;
+}
+
+@media (max-width: 560px) {
+  #cybertwin-3d-root .ct-stage {
+    height: 340px;
+  }
+
+  #cybertwin-3d-root .ct-stage-status > :last-child {
+    margin-inline-start: 0;
+  }
+}

@@ -1,0 +1,39 @@
+\documentclass[12pt]{article}
+\usepackage[a4paper,margin=1in]{geometry}
+\usepackage{hyperref}
+\usepackage[numbers,sort&compress]{natbib}
+
+\title{CyberTwin-3D Research Basis}
+\author{}
+\date{}
+
+\begin{document}
+\maketitle
+
+\section{Project Research Basis}
+
+The CAN-bus detection layer is motivated by recent work on simulated
+multi-node CAN intrusion detection and source identification
+\cite{oladimeji2025canguard}, together with real-time anomaly detection in a
+virtual CAN environment \cite{kirubhagaran2025realtime}. The 3D sensor-attack
+scenarios and graceful-degradation concept are aligned with the CARLA-based
+sensor resilience experiments of Sakhai et al.
+\cite{sakhai2025sensorresilience}.
+
+The response state machine combines the detection-to-mitigation workflow used
+for false-data attacks against brake-related ECUs \cite{dang2025fddms} with
+sensor-redundancy and healthy-controller switching
+\cite{huisman2025hybridcontrol}. The battery-management scenario is supported
+by secure voltage estimation and residual-based battery attack detection
+\cite{ghosh2025securevoltage,ghosh2025xgboostbattery}.
+
+The overall visual architecture follows the digital-twin feedback concept for
+secure cyber-physical transportation \cite{brodo2025digitaltwin} and
+vehicle-in-the-loop controller testing \cite{zhang2025vehicleintheloop}. The
+lightweight deployment objective is supported by recent compact CAN intrusion
+detection research \cite{le2026tinycnncan}.
+
+\bibliographystyle{plainnat}
+\bibliography{paper_sources}
+
+\end{document}
